@@ -2,6 +2,8 @@
 
 MazeGenerator - генератор лабиринтов, на основе алгоритма Прима.
 
+![app.png](docs/images/app.png)
+
 ## Unit тесты
 
 [src\test\java\edu\andryx](src/test/java/edu/andryxx)
@@ -22,6 +24,7 @@ MazeGenerator - генератор лабиринтов, на основе ал�
 ```shell
 mvn org.pitest:pitest-maven:mutationCoverage
 ```
+![pitreportexample.png](docs/images/pitreportexample.png)
 
 ## Stress testing
 
